@@ -134,3 +134,10 @@ section.referrals blockquote { border-left: 0; padding: 0; }
 }
 .referral-note a { color: #bbb; text-decoration: underline; }
 .referral-note a:hover { color: #fff; }
+
+/* Awards (below Education & Tools) */
+.resume-awards { margin-top: 20px; }
+.awards-list { list-style: none; padding: 0; margin: 0; columns: 3 220px; column-gap: 30px; }
+.awards-list li { color: #555; padding: 6px 0 6px 22px; position: relative; break-inside: avoid; }
+.awards-list li:before { content: "\f091"; font-family: FontAwesome; position: absolute; left: 0; top: 6px; color: #222; font-size: 13px; }
+.awards-list li:first-child { font-weight: 700; color: #222; }

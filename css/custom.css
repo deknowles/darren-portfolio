@@ -101,3 +101,7 @@ section.portfolio .portfolio-items .item .logo-tile .logo-frame img {
 .social-item a:hover .social-frame img { transform: scale(1.03); }
 .social-caption { display: block; margin-top: 10px; font-size: 13px; color: #777; line-height: 1.4; }
 .social-caption strong { display: block; font-size: 14px; color: #222; font-weight: 700; }
+
+/* Self-hosted video popups */
+.video-popup { position: relative; max-width: 960px; margin: 0 auto; }
+.video-popup video { width: 100%; display: block; background: #000; box-shadow: 0 10px 40px rgba(0,0,0,.5); }

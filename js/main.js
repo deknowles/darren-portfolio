@@ -169,7 +169,12 @@ $(function() {
     $('.video-grid').magnificPopup({
         delegate: 'a.video-link',
         type: 'iframe',
-        gallery: { enabled: true }
+        gallery: { enabled: true },
+        callbacks: {
+            // self-hosted videos open as inline players; stop them when the popup moves on or closes
+            change: function() { $('.video-popup video').each(function() { this.pause(); }); },
+            close: function() { $('.video-popup video').each(function() { this.pause(); }); }
+        }
     });
 
     /*========Contact Form (Netlify Forms)========*/

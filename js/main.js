@@ -160,6 +160,12 @@ $(function() {
         gallery: { enabled: true },
         image: { titleSrc: 'title' }
     });
+    $('.social-grid').magnificPopup({
+        delegate: 'a.social-img',
+        type: 'image',
+        gallery: { enabled: true },
+        image: { titleSrc: 'title' }
+    });
     $('.video-grid').magnificPopup({
         delegate: 'a.video-link',
         type: 'iframe',

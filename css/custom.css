@@ -125,3 +125,12 @@ section.referrals .heading h2 { color: #fff; }
 .referral-note p { color: #8a8a8a; font-size: 13px; margin: 10px 0 0; }
 @media (max-width: 767px) { .referral-featured blockquote { font-size: 20px; } }
 section.referrals blockquote { border-left: 0; padding: 0; }
+/* Referrals: two featured quotes side by side, source label under each name */
+.referral-featured-row { margin-bottom: 20px; }
+.referral-featured-row .referral-featured { margin: 0 0 40px; padding: 0 10px; }
+.referral-featured-row .referral-featured blockquote { font-size: 22px; }
+.referral-featured figcaption em, .referral-card figcaption em {
+    display: block; font-style: normal; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #6f6f6f; margin-top: 6px;
+}
+.referral-note a { color: #bbb; text-decoration: underline; }
+.referral-note a:hover { color: #fff; }

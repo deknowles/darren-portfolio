@@ -105,3 +105,23 @@ section.portfolio .portfolio-items .item .logo-tile .logo-frame img {
 /* Self-hosted video popups */
 .video-popup { position: relative; max-width: 960px; margin: 0 auto; }
 .video-popup video { width: 100%; display: block; background: #000; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+
+/* Referrals section */
+section.referrals { background: #1c1c1c; color: #fff; }
+section.referrals .heading h6 { color: #bbb; }
+section.referrals .heading h2 { color: #fff; }
+.referral-featured { margin: 0 0 50px; text-align: center; }
+.referral-featured blockquote {
+    font-size: 26px; line-height: 1.5; font-weight: 300; color: #fff; margin: 0 0 22px;
+}
+.referral-featured figcaption strong, .referral-card figcaption strong { display: block; font-weight: 700; color: #fff; }
+.referral-featured figcaption span, .referral-card figcaption span { display: block; font-size: 13px; color: #9a9a9a; margin-top: 2px; }
+.referral-item { margin-bottom: 30px; }
+.referral-card {
+    height: 100%; margin: 0; padding: 30px 28px 26px; background: #262626; border-top: 3px solid #fff;
+    display: flex; flex-direction: column; justify-content: space-between;
+}
+.referral-card blockquote { font-size: 15px; line-height: 1.7; color: #ddd; margin: 0 0 24px; }
+.referral-note p { color: #8a8a8a; font-size: 13px; margin: 10px 0 0; }
+@media (max-width: 767px) { .referral-featured blockquote { font-size: 20px; } }
+section.referrals blockquote { border-left: 0; padding: 0; }

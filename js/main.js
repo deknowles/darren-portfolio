@@ -37,7 +37,8 @@ $(window).on("load", function() {
     /*========Portfolio Isotope Setup========*/
     if ($(".portfolio-items").length) {
         var $elements = $(".portfolio-items");
-        $elements.isotope();
+        // start on whichever filter is marked as selected in the HTML (currently Healthcare Collateral)
+        $elements.isotope({ filter: $(".portfolio-filter .sel-item").attr("data-filter") || "*" });
         $(".portfolio-filter ul li").on("click", function() {
             $(".portfolio-filter ul li").removeClass("sel-item");
             $(this).addClass("sel-item");
